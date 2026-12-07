@@ -27,14 +27,12 @@
 
 ## 데모 신청 접수 (Supabase)
 
-양식은 Supabase의 `demo_requests` 테이블에 신청을 저장합니다. 처음 한 번 아래처럼 연결하세요.
+양식은 Supabase 프로젝트 **mediframe**(서울 리전)의 `demo_requests` 테이블에 신청을 저장합니다.
 
-1. Supabase에서 새 프로젝트를 만듭니다.
-2. SQL Editor에 `supabase/demo_requests.sql` 내용을 붙여넣고 Run 합니다.
-3. Project Settings → API Keys에서 Project URL과 Publishable key(`sb_publishable_...`)를 복사합니다.
-4. `index.html` 아래쪽 `<script>`의 `SUPABASE_URL`, `SUPABASE_KEY`에 넣고 커밋합니다.
-
-신청 내역은 Supabase 대시보드 → Table Editor → `demo_requests`에서 봅니다. 공개 키로는 신청을 추가만 할 수 있고 내역을 읽을 수 없습니다. 연결 전에는 양식이 "아직 연결되지 않았습니다"라고 안내합니다.
+- 신청 내역 보기: Supabase 대시보드 → mediframe 프로젝트 → Table Editor → `demo_requests`
+- 테이블과 보안 규칙: `supabase/demo_requests.sql`
+- `index.html`의 `SUPABASE_KEY`는 브라우저용 공개 키입니다. 이 키로는 신청을 추가만 할 수 있고 내역을 읽거나 고칠 수 없습니다.
+- 무료 플랜은 오래 쓰지 않으면 프로젝트가 일시정지될 수 있습니다. 그러면 양식이 "보내지 못했습니다"라고 안내하니, 대시보드에서 프로젝트를 다시 켜 주세요.
 
 ## 이전 버전
 
